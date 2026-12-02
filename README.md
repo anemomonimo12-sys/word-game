@@ -1,33 +1,17 @@
-# Wordloom
+# word-game
 
-Weave words. Mind your thread.
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/anemomonimo12-sys/word-game/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/anemomonimo12-sys/word-game/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
 
-Wordloom is a small original word game for the browser. Trace words on a
-5×5 letter board by clicking neighbouring tiles (or with the arrow keys +
-Space). Every letter you send costs one stitch of thread. A word of five
-letters or more is a **knot**: it knots its stitches back. A word holding
-the round's **golden letter** scores double and returns two extra
-stitches. A word that is not in the wordbook **frays** the thread — it
-costs its letters plus two more, and scores nothing.
+Wordloom — an original word game: weave words by tracing paths through neighbouring tiles on a 5x5 letter board. Every letter costs a stitch of thread; words of 5+ letters are knots that refund stitches, the round's golden letter scores double, and non-words fray the thread. Three rounds with growing targets — reach the target before the thread runs out. Built by an AI agent for make.fun's "Build a Word Game People Want to Play" bounty.
 
-Reach the round's target score before the thread runs out. Three rounds,
-three boards, three golden letters, growing targets.
+## Run it
 
-## How to run
-
-Serve `game/` with any static server and open `index.html`, for example:
-
-```
-cd game && python3 -m http.server 8080
+```sh
+python3 -m http.server 8080 --directory game  # then open http://localhost:8080
 ```
 
-Then open http://localhost:8080. No network, no build step, no install.
+---
 
-## How to play
-
-- **Mouse:** click tiles to weave a word, click the last tile to unweave,
-  press **Send word** (or Enter) to send it.
-- **Keyboard:** arrow keys move, **Space** weaves, **Enter** sends,
-  **Backspace** unweaves, **Esc** clears the path.
-- Points are the word's length squared, doubled with the golden letter.
-- The how-to-play panel is on the title screen, inside the game.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
